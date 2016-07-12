@@ -1,2 +1,2 @@
 Welcome to the culturasenred.com wiki!
-![](http://imgur.com/D7ogsu8)
+![](http://i.imgur.com/D7ogsu8.jpg)
